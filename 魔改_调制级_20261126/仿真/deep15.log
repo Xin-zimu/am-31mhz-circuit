@@ -1,0 +1,15 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * am-alt.3 frozen-driver round2: d05
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+ Reference value :  1.85000e-03 Reference value :  1.85296e-03 Reference value :  1.85595e-03 Reference value :  1.85887e-03 Reference value :  1.86184e-03 Reference value :  1.86460e-03 Reference value :  1.86724e-03 Reference value :  1.87009e-03 Reference value :  1.87313e-03 Reference value :  1.87611e-03 Reference value :  1.87905e-03 Reference value :  1.88205e-03 Reference value :  1.88510e-03 Reference value :  1.88813e-03 Reference value :  1.89111e-03 Reference value :  1.89410e-03 Reference value :  1.89711e-03 Reference value :  1.89981e-03 Reference value :  1.90243e-03 Reference value :  1.90532e-03 Reference value :  1.90825e-03 Reference value :  1.91111e-03 Reference value :  1.91404e-03 Reference value :  1.91700e-03 Reference value :  1.91999e-03 Reference value :  1.92296e-03 Reference value :  1.92578e-03 Reference value :  1.92870e-03 Reference value :  1.93174e-03 Reference value :  1.93454e-03 Reference value :  1.93730e-03 Reference value :  1.94029e-03 Reference value :  1.94328e-03 Reference value :  1.94626e-03 Reference value :  1.94922e-03 Reference value :  1.95194e-03 Reference value :  1.95444e-03 Reference value :  1.95687e-03 Reference value :  1.95935e-03 Reference value :  1.96144e-03 Reference value :  1.96364e-03 Reference value :  1.96576e-03 Reference value :  1.96796e-03 Reference value :  1.97032e-03 Reference value :  1.97267e-03 Reference value :  1.97515e-03 Reference value :  1.97813e-03 Reference value :  1.98119e-03 Reference value :  1.98388e-03 Reference value :  1.98635e-03 Reference value :  1.98862e-03 Reference value :  1.99032e-03 Reference value :  1.99182e-03 Reference value :  1.99354e-03 Reference value :  1.99587e-03 Reference value :  1.99829e-03
+No. of Data Rows : 603133
+binary raw file "deep15.raw"
+ngspice-47 done
