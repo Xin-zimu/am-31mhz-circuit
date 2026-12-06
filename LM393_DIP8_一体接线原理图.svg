@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1880" height="1020" viewBox="0 0 1880 1020" role="img" aria-labelledby="title">
+<title id="title">20 kHz 基带 · LM393 DIP-8 一体接线原理图</title>
+<style>
+text{font:20px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172e45}
+.title{font-size:44px;font-weight:700;fill:#fff}.subtitle{font-size:22px;fill:#d8e7f5}
+.ref,.number,.net,.purple,.ramptxt,.powertext,.gndtext{font-size:19px;font-weight:700}
+.value,.note{font-size:18px;fill:#435b71}.chiptitle{font-size:36px;font-weight:700}
+.pinfn{font-size:18px;font-weight:700;fill:#3c536b}.powertext{fill:#a82c39}.gndtext{fill:#273b50}
+.net{fill:#135d99}.purple{fill:#6d3886}.ramptxt{fill:#9a4700}
+.wire,.supply,.ground,.ramp,.wiper,.gap{fill:none;stroke:#273b50;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.supply{stroke:#a82c39;stroke-width:3.5}.ground{stroke-width:3.5}.ramp{stroke:#a54e04;stroke-width:3.5}.wiper{stroke:#6d3886}.gap{stroke:#fff;stroke-width:9}
+.part,.test{fill:#fff;stroke:#273b50;stroke-width:2.7}.test.wipertp{stroke:#6d3886}
+.chip{fill:#eaf2fa;stroke:#273b50;stroke-width:3;stroke-linejoin:round}
+.pad{fill:#d7e6f4;stroke:#273b50;stroke-width:2.5}
+.node{fill:#273b50}.pwrnode{fill:#a82c39}.rampnode{fill:#a54e04}
+</style>
+<rect width="1880" height="1020" fill="#fff"/>
+<rect width="1880" height="116" fill="#142e47"/>
+<rect x="30" y="909" width="1820" height="82" rx="12" fill="#eef4fa"/>
+<text x="40" y="55" class="title" text-anchor="start">20 kHz 基带 · LM393 八脚一体接线图</text>
+<text x="42" y="91" class="subtitle" text-anchor="start">元件面顶视，缺口朝上 · 左侧振荡，右侧占空比与幅度调节</text>
+<path d="M70 166L1805 166" class="supply"/>
+<path d="M70 864L1805 864" class="ground"/>
+<text x="70" y="153" class="powertext" text-anchor="start">+5 V</text>
+<text x="70" y="892" class="gndtext" text-anchor="start">GND</text>
+<path d="M90 166V240M90 290V570H655" class="wire"/>
+<rect x="79" y="240" width="22" height="50" rx="2" class="part"/>
+<text x="111" y="262" class="ref" text-anchor="start">RHT</text>
+<text x="111" y="284" class="value" text-anchor="start">30 kΩ</text>
+<path d="M390 570V692M390 742V864" class="wire"/>
+<rect x="379" y="692" width="22" height="50" rx="2" class="part"/>
+<text x="411" y="714" class="ref" text-anchor="start">RHB</text>
+<text x="411" y="736" class="value" text-anchor="start">10 kΩ</text>
+<path d="M470 166V239M470 289V330M470 330V439M470 461V505M470 555V570" class="wire"/>
+<rect x="459" y="239" width="22" height="50" rx="2" class="part"/>
+<text x="491" y="261" class="ref" text-anchor="start">RPU1</text>
+<text x="491" y="283" class="value" text-anchor="start">2.2 kΩ</text>
+<rect x="459" y="505" width="22" height="50" rx="2" class="part"/>
+<text x="491" y="527" class="ref" text-anchor="start">RHF</text>
+<text x="491" y="549" class="value" text-anchor="start">20 kΩ</text>
+<path d="M150 450V330H191M291 330H332M418 330H655" class="wire"/>
+<rect x="191" y="319" width="100" height="22" rx="2" class="part"/>
+<text x="241" y="274" class="ref" text-anchor="middle">RVRF</text>
+<text x="241" y="366" class="value" text-anchor="middle">100 kΩ 可调</text>
+<rect x="332" y="319" width="86" height="22" rx="2" class="part"/>
+<text x="375" y="309" class="ref" text-anchor="middle">RFIX</text>
+<text x="375" y="366" class="value" text-anchor="middle">22 kΩ</text>
+<path d="M310 330V296H241V313" class="wiper"/>
+<path d="M234 308H248L241 319Z" class="arrow"/>
+<style>.arrow{fill:#6d3886}</style>
+<circle cx="310" cy="330" r="5" class="node"/>
+<text x="196" y="397" class="purple" text-anchor="start">RVRF 滑端并到 RFIX 一侧</text>
+<path d="M150 450H655" class="ramp"/>
+<text x="525" y="438" class="ramptxt" text-anchor="start">RAMP</text>
+<path d="M150 450V559M150 581V689M150 701V864" class="wire"/>
+<path d="M136 689h28m-28 12h28" class="wire"/>
+<text x="173" y="690" class="ref" text-anchor="start">CT</text>
+<text x="173" y="712" class="value" text-anchor="start">1 nF C0G</text>
+<path d="M470 439C484 439 484 461 470 461" class="gap"/>
+<path d="M470 439C484 439 484 461 470 461" class="wire"/>
+<path d="M150 559C164 559 164 581 150 581" class="gap"/>
+<path d="M150 559C164 559 164 581 150 581" class="wire"/>
+<circle cx="150" cy="450" r="5" class="rampnode"/>
+<path d="M570 330L570 283" class="wire"/>
+<circle cx="570" cy="283" r="6" class="test "/>
+<text x="583" y="289" class="net" text-anchor="start">TP_OSC</text>
+<circle cx="570" cy="330" r="5" class="node"/>
+<text x="552" y="558" class="net" text-anchor="start">HYST</text>
+<path d="M655 690H610V864" class="wire"/>
+<path d="M690 250H818Q818 278 850 278Q882 278 882 250H1010V750H690Z" class="chip"/>
+<text x="850" y="235" class="note" text-anchor="middle">缺口</text>
+<text x="850" y="368" class="chiptitle" text-anchor="middle">LM393P</text>
+<text x="850" y="400" class="note" text-anchor="middle">DIP‑8</text>
+<rect x="655" y="315" width="35" height="30" rx="3" class="pad"/>
+<rect x="1010" y="315" width="35" height="30" rx="3" class="pad"/>
+<text x="672" y="337" class="number" text-anchor="middle">1</text>
+<text x="1027" y="337" class="number" text-anchor="middle">8</text>
+<text x="707" y="315" class="pinfn" text-anchor="start">1OUT</text>
+<text x="993" y="315" class="pinfn" text-anchor="end">VCC</text>
+<rect x="655" y="435" width="35" height="30" rx="3" class="pad"/>
+<rect x="1010" y="435" width="35" height="30" rx="3" class="pad"/>
+<text x="672" y="457" class="number" text-anchor="middle">2</text>
+<text x="1027" y="457" class="number" text-anchor="middle">7</text>
+<text x="707" y="435" class="pinfn" text-anchor="start">1IN−</text>
+<text x="993" y="435" class="pinfn" text-anchor="end">2OUT</text>
+<rect x="655" y="555" width="35" height="30" rx="3" class="pad"/>
+<rect x="1010" y="555" width="35" height="30" rx="3" class="pad"/>
+<text x="672" y="577" class="number" text-anchor="middle">3</text>
+<text x="1027" y="577" class="number" text-anchor="middle">6</text>
+<text x="707" y="555" class="pinfn" text-anchor="start">1IN+</text>
+<text x="993" y="555" class="pinfn" text-anchor="end">2IN−</text>
+<rect x="655" y="675" width="35" height="30" rx="3" class="pad"/>
+<rect x="1010" y="675" width="35" height="30" rx="3" class="pad"/>
+<text x="672" y="697" class="number" text-anchor="middle">4</text>
+<text x="1027" y="697" class="number" text-anchor="middle">5</text>
+<text x="707" y="675" class="pinfn" text-anchor="start">GND</text>
+<text x="993" y="675" class="pinfn" text-anchor="end">2IN+</text>
+<path d="M690 450H779V521H921V570H1010" class="ramp"/>
+<text x="850" y="499" class="ramptxt" text-anchor="middle">2 ↔ 6 跳线</text>
+<text x="850" y="622" class="note" text-anchor="middle">两脚共用 RAMP</text>
+<path d="M1045 330H1106V166" class="wire"/>
+<path d="M1045 450H1630" class="wire"/>
+<text x="1090" y="438" class="net" text-anchor="start">PWM_RAW</text>
+<circle cx="1630" cy="450" r="6" class="test "/>
+<text x="1630" y="429" class="net" text-anchor="end">TP_PWM</text>
+<path d="M1255 166V287M1255 337V439M1255 461V665M1255 715V765M1255 815V864" class="wire"/>
+<rect x="1244" y="287" width="22" height="50" rx="2" class="part"/>
+<text x="1276" y="309" class="ref" text-anchor="start">RDT</text>
+<text x="1276" y="331" class="value" text-anchor="start">10 kΩ</text>
+<rect x="1244" y="665" width="22" height="50" rx="2" class="part"/>
+<text x="1276" y="687" class="ref" text-anchor="start">RVD</text>
+<text x="1276" y="709" class="value" text-anchor="start">10 kΩ</text>
+<rect x="1244" y="765" width="22" height="50" rx="2" class="part"/>
+<text x="1276" y="787" class="ref" text-anchor="start">RDB</text>
+<text x="1276" y="809" class="value" text-anchor="start">4.7 kΩ</text>
+<path d="M1045 690H1238" class="wiper"/>
+<path d="M1232 683V697L1244 690Z" class="arrow"/>
+<text x="1090" y="676" class="purple" text-anchor="start">DUTY</text>
+<path d="M1255 439C1269 439 1269 461 1255 461" class="gap"/>
+<path d="M1255 439C1269 439 1269 461 1255 461" class="wire"/>
+<path d="M1505 166V288M1505 338V585M1505 635V864" class="wire"/>
+<rect x="1494" y="288" width="22" height="50" rx="2" class="part"/>
+<text x="1526" y="310" class="ref" text-anchor="start">RPU2</text>
+<text x="1526" y="332" class="value" text-anchor="start">2.2 kΩ</text>
+<rect x="1494" y="585" width="22" height="50" rx="2" class="part"/>
+<text x="1484" y="607" class="ref" text-anchor="end">RVA</text>
+<text x="1484" y="629" class="value" text-anchor="end">20 kΩ</text>
+<path d="M1522 610H1630" class="wiper"/>
+<path d="M1527 603V617L1516 610Z" class="arrow"/>
+<circle cx="1630" cy="610" r="6" class="test wipertp"/>
+<text x="1630" y="592" class="purple" text-anchor="end">V1 / TP_V1</text>
+<text x="1630" y="650" class="note" text-anchor="end">幅度输出</text>
+<path d="M1695 166V513M1695 525V864M1805 166V513M1805 525V864" class="wire"/>
+<path d="M1681 513h28m-28 12h28" class="wire"/>
+<text x="1672" y="514" class="ref" text-anchor="end">去耦</text>
+<text x="1672" y="536" class="value" text-anchor="end">100 nF</text>
+<path d="M1791 513h28m-28 12h28" class="wire"/>
+<text x="1782" y="514" class="ref" text-anchor="end">入口</text>
+<text x="1782" y="536" class="value" text-anchor="end">10 µF</text>
+<text x="1830" y="507" class="ref" text-anchor="start">+</text>
+<text x="1750" y="201" class="note" text-anchor="middle">电源去耦</text>
+<circle cx="90" cy="166" r="5" class="pwrnode"/>
+<circle cx="470" cy="166" r="5" class="pwrnode"/>
+<circle cx="1106" cy="166" r="5" class="pwrnode"/>
+<circle cx="1255" cy="166" r="5" class="pwrnode"/>
+<circle cx="1505" cy="166" r="5" class="pwrnode"/>
+<circle cx="1695" cy="166" r="5" class="pwrnode"/>
+<circle cx="1805" cy="166" r="5" class="pwrnode"/>
+<circle cx="150" cy="864" r="5" class="node"/>
+<circle cx="390" cy="864" r="5" class="node"/>
+<circle cx="610" cy="864" r="5" class="node"/>
+<circle cx="1255" cy="864" r="5" class="node"/>
+<circle cx="1505" cy="864" r="5" class="node"/>
+<circle cx="1695" cy="864" r="5" class="node"/>
+<circle cx="1805" cy="864" r="5" class="node"/>
+<circle cx="470" cy="330" r="5" class="node"/>
+<circle cx="390" cy="570" r="5" class="node"/>
+<circle cx="470" cy="570" r="5" class="node"/>
+<circle cx="1505" cy="450" r="5" class="node"/>
+<text x="51" y="941" class="note" text-anchor="start">实心点表示导线相连，拱桥表示导线跨过。棕色线是 2 脚和 6 脚之间的实物跳线，可从焊接面走线。100 nF 靠近 8、4 脚，10 µF 放电源入口。</text>
+<text x="51" y="971" class="note" text-anchor="start">上电后测 1 脚，调 RVRF 至 20 kHz（周期 50 µs）。调 RVD 时测 7 脚占空比，调 RVA 时测 V1 幅度。</text>
+</svg>
