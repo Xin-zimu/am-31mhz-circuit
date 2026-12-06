@@ -1,0 +1,11 @@
+* Runner
+.control
+source carrier_560.cir
+
+set filetype=binary
+set num_threads=1
+save v(out) v(rf) i(vsup)
+tran .25n 2.04m 2m .25n uic
+write carrier_560.raw
+quit
+.endc

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="660" viewBox="0 0 900 660"><rect width="900" height="660" fill="white"/><g font-family="Microsoft YaHei, sans-serif" fill="#172e41">
+<text x="25" y="40" font-size="26">发射端电源模块    /    9 V → 5 V</text>
+<text x="25" y="70" font-size="17">JP1 平时短接，测量时拔开并串入直流电流表。</text>
+<path d="M 55 145 H 148 M 189 145 H 438 M 555 145 H 835 M 55 288 H 835 M 493 194 V 288" fill="none" stroke="#20465f" stroke-width="3"/>
+<rect x="438" y="104" width="117" height="90" rx="5" fill="#e9f2f3" stroke="#20465f" stroke-width="3"/>
+<text x="448" y="137" font-size="17">L7805CV</text>
+<text x="444" y="163" font-size="17">1</text>
+<text x="535" y="163" font-size="17">3</text>
+<text x="483" y="186" font-size="17">2</text>
+<circle cx="150" cy="145" r="5" fill="white" stroke="#20465f" stroke-width="2"/>
+<circle cx="187" cy="145" r="5" fill="white" stroke="#20465f" stroke-width="2"/>
+<path d="M 150 140 V 125 H 187 V 140" fill="none" stroke="#20465f" stroke-width="3"/>
+<text x="134" y="110" font-size="17">JP1</text>
+<text x="26" y="135" font-size="17">BAT+</text>
+<text x="24" y="316" font-size="17">BAT−</text>
+<text x="736" y="133" font-size="17">J2-1　+5 V</text>
+<text x="736" y="316" font-size="17">J2-2　GND</text>
+<text x="505" y="268" font-size="15">金属背板接 2 脚</text>
+<path d="M 250 145 V 207 M 235 207 h 30 M 235 216 h 30 M 250 216 V 288" fill="none" stroke="#20465f" stroke-width="3"/>
+<circle cx="250" cy="145" r="4" fill="#20465f"/>
+<circle cx="250" cy="288" r="4" fill="#20465f"/>
+<text x="267" y="239" font-size="15">10 µF</text>
+<path d="M 363 145 V 207 M 348 207 h 30 M 348 216 h 30 M 363 216 V 288" fill="none" stroke="#20465f" stroke-width="3"/>
+<circle cx="363" cy="145" r="4" fill="#20465f"/>
+<circle cx="363" cy="288" r="4" fill="#20465f"/>
+<text x="380" y="239" font-size="15">4 × 100 nF</text>
+<path d="M 640 145 V 207 M 625 207 h 30 M 625 216 h 30 M 640 216 V 288" fill="none" stroke="#20465f" stroke-width="3"/>
+<circle cx="640" cy="145" r="4" fill="#20465f"/>
+<circle cx="640" cy="288" r="4" fill="#20465f"/>
+<text x="657" y="239" font-size="15">100 nF</text>
+<text x="226" y="195" font-size="17">+</text>
+<circle cx="493" cy="288" r="4" fill="#20465f"/>
+<text x="26" y="365" font-size="17">输入四只 100 nF 并联。输入、输出旁路紧靠 U1 引脚，共地回路尽量短。</text>
+<path d="M 25 390 H 875" stroke="#b7c6cc"/>
+<text x="25" y="427" font-size="22">J2 实物分线</text>
+<text x="25" y="454" font-size="16">每块板各走一对线，两根线靠拢；两路地线分别接回 J2-2。</text>
+<g fill="none" stroke-width="3">
+<path d="M 166 512 H 205 V 480 H 570 M 205 512 V 555 H 570" stroke="#9a451d"/>
+<path d="M 166 595 H 265 V 516 H 570 M 265 595 H 570" stroke="#20465f"/>
+<path d="M 265 547 V 563" stroke="white" stroke-width="10"/>
+<path d="M 265 547 V 563" stroke="#20465f"/>
+</g>
+<circle cx="205" cy="512" r="4" fill="#9a451d"/>
+<circle cx="265" cy="595" r="4" fill="#20465f"/>
+<text x="48" y="518" font-size="18">J2-1　+5 V</text>
+<text x="48" y="601" font-size="18">J2-2　GND</text>
+<g fill="#eef4f5" stroke="#20465f"><rect x="570" y="465" width="298" height="62"/><rect x="570" y="540" width="298" height="68"/></g>
+<g font-size="15"><text x="580" y="486">+5 V</text><text x="580" y="521">GND</text><text x="641" y="488">射频板入口</text><text x="641" y="513">C3 100 nF ∥ C4 10 µF</text>
+<text x="580" y="561">+5 V</text><text x="580" y="600">GND</text><text x="641" y="564">基带板入口</text><text x="641" y="591">CDEC 100 nF ∥ CBULK 10 µF</text></g>
+<text x="26" y="643" font-size="16">两板的去耦电容均跨接在各自的 +5 V 与 GND 之间；电解正端接 +5 V。</text>
+</g></svg>

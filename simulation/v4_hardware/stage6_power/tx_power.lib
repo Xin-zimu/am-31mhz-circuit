@@ -1,0 +1,12 @@
+* TX supply module. External pins: battery positive after ammeter, ground, +5 V.
+* System-level budgeting model, not an ST silicon or startup model.
+.subckt TX_POWER vin gnd out
+Cbulk vin gnd 10u
+Cin vin gnd 400n
+Cout out gnd 100n
+* 8 mA budgeting allowance at nominal input. Taper only for simulation startup.
+Bground vin gnd I={8m*min(1,max(0,V(vin,gnd)/7))}
+* Series pass element: same load current comes from battery. Assumed 2 V
+* headroom, 50 milliohm DC slope and 0.5 A numerical charging-current cap.
+Bpass vin out I={min(0.5,max(0,(min(5,max(0,V(vin,gnd)-2))-V(out,gnd))/0.05))}
+.ends TX_POWER

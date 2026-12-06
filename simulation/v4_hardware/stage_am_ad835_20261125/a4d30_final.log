@@ -1,0 +1,85 @@
+Warning: singular matrix:  check node trim_b
+
+Note: Starting dynamic gmin stepping
+Warning: singular matrix:  check node trim_b
+
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: singular matrix:  check node trim_b
+
+Warning: singular matrix:  check node trim_b
+
+Warning: singular matrix:  check node trim_b
+
+Warning: singular matrix:  check node trim_b
+
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully
+
+Note: No compatibility mode selected!
+
+
+Circuit: * runner
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: * ad835 driven by independently simulated c4 and baseband
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vs                                           5
+vcc                                    4.99897
+out                                   0.338984
+rf                                     -0.0401
+x                                    -0.413332
+vp                                           5
+vn                                          -5
+xam.p                                -0.024034
+xam.f                                -0.024034
+xam.o                                -0.024034
+w                                   -0.0240314
+tp3                                  0.0018483
+drv_b                                 0.120064
+drv_c                                  4.83513
+drv_e                               3.9688e-06
+ef_e                                   4.08382
+sense_out                              4.08382
+coil_a                                 4.08382
+coil_b                                 4.08382
+coil_out                               4.08382
+coil_c                                 4.08382
+trim_a                                 2.63105
+trim_b                                 2.63105
+ant_feed                               2.63105
+ant_r                                  2.63105
+ant_l                                  2.63105
+ant_n2                                 2.63105
+b.xam.bout#branch                  2.58797e-05
+b.xam.bprod#branch                 2.40342e-14
+bc4_rf#branch                     -5.89307e-05
+bc4_out#branch                               0
+lant#branch                        7.73422e-11
+llead#branch                       2.05259e-11
+ltune#branch                       1.88965e-11
+vant#branch                        8.26043e-11
+vn#branch                                0.016
+vp#branch                               -0.016
+vbb_x#branch                      -5.86668e-06
+vsup#branch                          -0.020541
+
+ Reference value :  1.08000e-03 Reference value :  1.08264e-03 Reference value :  1.08559e-03 Reference value :  1.08874e-03 Reference value :  1.09249e-03 Reference value :  1.09544e-03 Reference value :  1.09878e-03 Reference value :  1.10226e-03 Reference value :  1.10544e-03 Reference value :  1.10782e-03 Reference value :  1.11061e-03 Reference value :  1.11351e-03 Reference value :  1.11645e-03 Reference value :  1.11911e-03 Reference value :  1.12161e-03 Reference value :  1.12441e-03 Reference value :  1.12715e-03 Reference value :  1.12978e-03 Reference value :  1.13212e-03 Reference value :  1.13451e-03 Reference value :  1.13696e-03 Reference value :  1.13962e-03 Reference value :  1.14235e-03 Reference value :  1.14500e-03 Reference value :  1.14799e-03 Reference value :  1.15110e-03 Reference value :  1.15365e-03 Reference value :  1.15644e-03 Reference value :  1.15906e-03 Reference value :  1.16209e-03 Reference value :  1.16528e-03 Reference value :  1.16759e-03 Reference value :  1.16991e-03 Reference value :  1.17195e-03 Reference value :  1.17375e-03 Reference value :  1.17584e-03 Reference value :  1.17775e-03 Reference value :  1.17961e-03 Reference value :  1.18129e-03 Reference value :  1.18287e-03 Reference value :  1.18422e-03 Reference value :  1.18539e-03 Reference value :  1.18708e-03 Reference value :  1.18943e-03 Reference value :  1.19130e-03 Reference value :  1.19385e-03 Reference value :  1.19637e-03 Reference value :  1.19864e-03 Reference value :  1.20107e-03 Reference value :  1.20288e-03 Reference value :  1.20513e-03 Reference value :  1.20717e-03 Reference value :  1.20890e-03 Reference value :  1.21064e-03 Reference value :  1.21291e-03 Reference value :  1.21460e-03 Reference value :  1.21594e-03 Reference value :  1.21748e-03 Reference value :  1.21896e-03 Reference value :  1.22017e-03 Reference value :  1.22166e-03 Reference value :  1.22337e-03 Reference value :  1.22553e-03 Reference value :  1.22828e-03 Reference value :  1.23044e-03 Reference value :  1.23239e-03 Reference value :  1.23471e-03 Reference value :  1.23647e-03 Reference value :  1.23819e-03 Reference value :  1.24045e-03 Reference value :  1.24295e-03 Reference value :  1.24512e-03 Reference value :  1.24690e-03 Reference value :  1.24850e-03
+No. of Data Rows : 341348
+binary raw file "a4d30_final.raw"
+ngspice-47 done

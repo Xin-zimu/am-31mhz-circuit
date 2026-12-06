@@ -1,0 +1,11 @@
+* Runner
+.control
+source a4d50_bjt_392.cir
+
+set filetype=binary
+set num_threads=1
+save v(out) v(tp3) i(vsup) v(v1) i(v5) v(tp3) v(tp3) v(drv_b) v(drv_c) v(drv_e) v(ef_e) v(ant_feed) i(vant)
+tran 0.5n 2m 1.83m 0.5n uic
+write a4d50_bjt_392.raw
+quit
+.endc

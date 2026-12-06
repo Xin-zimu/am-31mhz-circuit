@@ -1,0 +1,12 @@
+* Runner
+.control
+set ngbehavior=ps
+source bb_a1d10.cir
+
+set filetype=binary
+set num_threads=1
+save v(v1) v(x) i(v5) i(vp) i(vn)
+tran 20n 2m 1.76m 20n uic
+write bb_a1d10.raw
+quit
+.endc

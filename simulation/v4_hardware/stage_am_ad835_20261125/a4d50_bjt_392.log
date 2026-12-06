@@ -1,0 +1,21 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * runner
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: * am-alt.3 frozen-driver round2: d05
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+ Reference value :  1.83000e-03 Reference value :  1.83462e-03 Reference value :  1.83924e-03 Reference value :  1.84388e-03 Reference value :  1.84862e-03 Reference value :  1.85338e-03 Reference value :  1.85809e-03 Reference value :  1.86213e-03 Reference value :  1.86594e-03 Reference value :  1.86989e-03 Reference value :  1.87380e-03 Reference value :  1.87821e-03 Reference value :  1.88287e-03 Reference value :  1.88746e-03 Reference value :  1.89180e-03 Reference value :  1.89625e-03 Reference value :  1.90052e-03 Reference value :  1.90507e-03 Reference value :  1.90963e-03 Reference value :  1.91399e-03 Reference value :  1.91811e-03 Reference value :  1.92249e-03 Reference value :  1.92661e-03 Reference value :  1.93080e-03 Reference value :  1.93494e-03 Reference value :  1.93927e-03 Reference value :  1.94333e-03 Reference value :  1.94781e-03 Reference value :  1.95200e-03 Reference value :  1.95644e-03 Reference value :  1.96051e-03 Reference value :  1.96416e-03 Reference value :  1.96762e-03 Reference value :  1.97140e-03 Reference value :  1.97478e-03 Reference value :  1.97904e-03 Reference value :  1.98309e-03 Reference value :  1.98741e-03 Reference value :  1.99177e-03 Reference value :  1.99624e-03
+No. of Data Rows : 427234
+binary raw file "a4d50_bjt_392.raw"
+ngspice-47 done

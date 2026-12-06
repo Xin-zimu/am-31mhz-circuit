@@ -1,0 +1,85 @@
+Warning: singular matrix:  check node ant_n2
+
+Note: Starting dynamic gmin stepping
+Warning: singular matrix:  check node trim_b
+
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: singular matrix:  check node trim_b
+
+Warning: singular matrix:  check node trim_b
+
+Warning: singular matrix:  check node trim_b
+
+Warning: singular matrix:  check node trim_b
+
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully
+
+Note: No compatibility mode selected!
+
+
+Circuit: * runner
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: * ad835 driven by independently simulated c4 and baseband
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vs                                           5
+vcc                                    4.99897
+out                                   0.338984
+rf                                     -0.0401
+x                                    -0.413491
+vp                                           5
+vn                                          -5
+w                                   -0.0235165
+xam.9                                -0.023519
+xam.10                               -0.023519
+xam.77                               -0.023519
+tp3                                 0.00185936
+drv_b                                 0.120073
+drv_c                                  4.83513
+drv_e                              3.96904e-06
+ef_e                                   4.08382
+sense_out                              4.08382
+coil_a                                 4.08382
+coil_b                                 4.08382
+coil_out                               4.08382
+coil_c                                 4.08382
+trim_a                                 2.63105
+trim_b                                 2.63105
+ant_feed                               2.63105
+ant_r                                  2.63105
+ant_l                                  2.63105
+ant_n2                                 2.63105
+b.xam.b2#branch                    2.50995e-05
+b.xam.b1#branch                    2.35194e-14
+bc4_rf#branch                     -5.88414e-05
+bc4_out#branch                               0
+lant#branch                         6.4609e-11
+llead#branch                       1.78313e-12
+ltune#branch                      -4.77136e-13
+vant#branch                        6.72401e-11
+vn#branch                            0.0167554
+vp#branch                           -0.0166667
+vbb_x#branch                      -5.03811e-06
+vsup#branch                          -0.020541
+
+ Reference value :  1.08000e-03 Reference value :  1.08516e-03 Reference value :  1.08954e-03 Reference value :  1.09474e-03 Reference value :  1.10011e-03 Reference value :  1.10470e-03 Reference value :  1.10891e-03 Reference value :  1.11411e-03 Reference value :  1.11909e-03 Reference value :  1.12391e-03 Reference value :  1.12841e-03 Reference value :  1.13284e-03 Reference value :  1.13804e-03 Reference value :  1.14308e-03 Reference value :  1.14808e-03 Reference value :  1.15319e-03 Reference value :  1.15805e-03 Reference value :  1.16250e-03 Reference value :  1.16727e-03 Reference value :  1.17185e-03 Reference value :  1.17645e-03 Reference value :  1.18138e-03 Reference value :  1.18628e-03 Reference value :  1.19125e-03 Reference value :  1.19598e-03 Reference value :  1.20061e-03 Reference value :  1.20526e-03 Reference value :  1.20977e-03 Reference value :  1.21425e-03 Reference value :  1.21881e-03 Reference value :  1.22329e-03 Reference value :  1.22744e-03 Reference value :  1.23186e-03 Reference value :  1.23653e-03 Reference value :  1.24108e-03 Reference value :  1.24521e-03 Reference value :  1.24850e-03
+No. of Data Rows : 341360
+binary raw file "a4d50_third.raw"
+ngspice-47 done

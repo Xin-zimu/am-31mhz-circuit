@@ -1,0 +1,11 @@
+* Runner
+.control
+source a2d30_final.cir
+
+set filetype=binary
+set num_threads=1
+save v(out) v(tp3) i(vsup)  v(rf) v(w) v(x) i(vp) i(vn) v(drv_b) v(drv_c) v(drv_e) v(ef_e) v(ant_feed) i(vant)
+tran 0.5n 1.25m 1.08m 0.5n 
+write a2d30_final.raw
+quit
+.endc
