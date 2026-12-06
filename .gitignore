@@ -108,3 +108,13 @@ simulation/v4_hardware/stage_am_alt3_3_20261117/*.out
 
 # 采购核对工具的本机依赖与中间件
 output/procurement_audit_20261119/node_modules/
+
+# ============================================================
+# 2026-12-06 补登记（CIN2 复核仿真波形转储）：
+# ============================================================
+# sim_cin2/*.dat 是 ngspice ASCII 波形输出（全目录约 82 MB，tr.dat 单项 54 MB），
+# 可由同目录 *.cir + tr.py / sweep.py / steady.py / opt.py 重跑再生；
+# 结论数值已固化在 复核报告_CIN2替代_20261126.md，原始转储只留本机。
+# 注意：按目录精确排除，避免误伤已入库的
+#   simulation/v4_hardware/models/TI_LM393/.../test1.dat
+outputs/31mhz_1uh_rx_bom_20261125/sim_cin2/*.dat
